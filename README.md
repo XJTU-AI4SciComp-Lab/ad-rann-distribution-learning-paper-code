@@ -1,7 +1,7 @@
 # AD-RaNN-Distribution-Learning-Paper-Code
 
 [![DOI](https://zenodo.org/badge/1319973836.svg)](https://doi.org/10.5281/zenodo.21759015)
-[![Paper](https://img.shields.io/badge/arXiv-2604.23999-b31b1b.svg)](https://arxiv.org/abs/2604.23999)
+[![JCP](https://img.shields.io/badge/JCP-570(2027)115603-informational)](https://doi.org/10.1016/j.jcp.2026.115603)
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 
 Official MATLAB implementation of **Adaptive-Distribution Randomized Neural Networks (AD-RaNN)** for PDE solving and operator learning.
@@ -128,14 +128,15 @@ run("tests/run_extended_tests.m")
 If you use this code, please cite the paper:
 
 ```bibtex
-@article{yang2026adrann,
-  title         = {Adaptive-Distribution Randomized Neural Networks for PDEs: A Low-Dimensional Distribution-Learning Framework},
-  author        = {Yang, You and Wang, Fei},
-  year          = {2026},
-  eprint        = {2604.23999},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.NA},
-  url           = {https://arxiv.org/abs/2604.23999}
+@article{Yang2027ADRaNN,
+  author  = {You Yang and Fei Wang},
+  title   = {Adaptive-distribution randomized neural networks for {PDEs}:
+             A low-dimensional distribution-learning framework},
+  journal = {Journal of Computational Physics},
+  volume  = {570},
+  pages   = {115603},
+  year    = {2027},
+  doi     = {10.1016/j.jcp.2026.115603}
 }
 ```
 
